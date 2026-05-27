@@ -1,0 +1,330 @@
+.kbase {
+    background: #f0f2f5;
+    padding: 2.5rem 0 4rem;
+}
+
+.kbase .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.kbase .head {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.kbase .head h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 60px;
+    font-weight: 400;
+    color: #3B82F6;
+    margin-bottom: 0.5rem;
+}
+
+.kbase .head h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #3B82F6;
+    opacity: 0.8;
+}
+
+.kbase .block {
+    margin-bottom: 3rem;
+    margin-top: 3rem;
+}
+
+.kbase .block > h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 40px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-bottom: 5rem;
+    text-align: left;
+}
+
+.kbase .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.kbase .card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    padding-bottom: 1.25rem;
+}
+
+.kbase .card > img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.kbase .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1rem 0;
+    margin-bottom: 0.3rem;
+}
+
+.kbase .tag {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #3B82F6;
+    background: #3B82F633;
+    padding: 0.3rem 0.8rem;
+    border-radius: 16px;
+}
+
+.kbase .time {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #1A1F2E80;
+}
+
+.kbase .card h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #1A1F2E;
+    text-align: left;
+    padding: 0.75rem 1.25rem 0;
+    margin: 0 0 0.5rem;
+    line-height: 1.3;
+}
+
+.kbase .card > p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #1A1F2E80;
+    text-align: left;
+    line-height: 1.45;
+    padding: 0 1.25rem;
+    margin: 0 0 1.25rem;
+    flex: 1;
+}
+
+.kbase .read {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #3B82F6;
+    text-decoration: none;
+    text-align: left;
+    padding: 0 1.25rem;
+    margin-top: auto;
+}
+
+.kbase .read:hover {
+    text-decoration: underline;
+}
+
+.kbase .gloss {
+    margin-top: 5rem;
+}
+
+.kbase .gloss .terms {
+    list-style: none;
+    background: #fff;
+    overflow: hidden;
+}
+
+.kbase .terms li {
+    padding: 0rem 1.5rem;
+    border-left: 5px solid #3B82F6;
+    margin-bottom: 2rem;
+}
+
+.kbase .terms li:last-child {
+    border-bottom: none;
+}
+
+.kbase .line {
+    margin-bottom: 0.35rem;
+}
+
+.kbase .line strong {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #1A1F2E;
+}
+
+.kbase .cat {
+    display: inline-block;
+    margin-left: 0.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #6b7280;
+    background: #f0f2f5;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    font-weight: 400;
+}
+
+.kbase .def {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #6b7280;
+    line-height: 1.45;
+    margin-top: 1.25rem;
+}
+
+.kbase .more {
+    display: block;
+    text-align: center;
+    margin-top: 1.25rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #3B82F6;
+    text-decoration: none;
+}
+
+.kbase .more:hover {
+    text-decoration: underline;
+}
+
+.kbase .clips {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.kbase .clip {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 10px 0 #3B82F633;
+    padding-bottom: 1rem;
+}
+
+.kbase .thumb {
+    position: relative;
+    aspect-ratio: 16 / 10;
+}
+
+.kbase .thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.kbase .clip h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #1A1F2E;
+    padding: 1rem 1.25rem 0.35rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+}
+
+.kbase .info,
+.kbase .views {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #6b7280;
+    padding: 0 1.25rem;
+}
+
+.kbase .views {
+    margin-top: 1rem;
+}
+
+
+@media (max-width: 1536px) {
+    .kbase {
+        padding: 2rem 0 3.5rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .kbase .container {
+        padding: 0 1.5rem;
+    }
+
+    .kbase .head h1 {
+        font-size: 44px;
+    }
+
+    .kbase .head h3 {
+        font-size: 20px;
+    }
+
+    .kbase .block > h2 {
+        font-size: 28px;
+    }
+
+    .kbase .cards,
+    .kbase .clips {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .kbase {
+        padding: 2rem 0 3rem;
+    }
+
+    .kbase .container {
+        padding: 0 1.25rem;
+    }
+
+    .kbase .head h1 {
+        font-size: 32px;
+    }
+
+    .kbase .head h3 {
+        font-size: 18px;
+    }
+
+    .kbase .cards,
+    .kbase .clips {
+        grid-template-columns: 1fr;
+    }
+
+    .kbase .block > h2 {
+        font-size: 26px;
+    }
+
+    .kbase .card h3 {
+        font-size: 20px;
+    }
+
+    .kbase .card > p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 375px) {
+    .kbase .container {
+        padding: 0 1rem;
+    }
+
+    .kbase .head h1 {
+        font-size: 26px;
+    }
+
+    .kbase .head h3 {
+        font-size: 16px;
+    }
+
+    .kbase .block > h2 {
+        font-size: 22px;
+    }
+
+    .kbase .read {
+        font-size: 16px;
+    }
+}

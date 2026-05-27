@@ -1,0 +1,1038 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 4rem 0 3rem;
+}
+
+.hero-section .container {
+    padding: 0 2rem;
+}
+
+.hero-title {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: 100;
+    font-size: 96px;
+    line-height: 1.1;
+    color: #1a1a1a;
+}
+
+.hero-title img {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 0.25em;
+    max-height: 0.85em;
+    width: auto;
+}
+
+.slider-section .container {
+    padding: 0 2rem;
+}
+
+.slider {
+    position: relative;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.slider-track {
+    display: flex;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    border-radius: 12px;
+}
+
+.slider-track::-webkit-scrollbar {
+    display: none;
+}
+
+.slider-slide {
+    flex: 0 0 100%;
+}
+
+.slider-slide img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+  
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: none;
+    border-radius: 10px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    color: #3B82F6;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.slider-btn-prev {
+    left: 14px;
+}
+
+.slider-btn-next {
+    right: 14px;
+}
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.slider-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: none;
+    background: #fff;
+    cursor: pointer;
+}
+
+.slider-dot.active {
+    background: #3B82F6;
+}
+
+.education {
+    font-family: "Times New Roman", Times, serif;
+    background: #fff;
+    padding: 4rem 0 4rem;
+}
+
+.education .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.education h1 {
+    font-family:'Times New Roman', Times, serif ;
+    font-size: 60px;
+    font-weight: 60;
+    color: #1A1F2E;
+    margin-bottom: 2rem;
+
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.education .grid-1 {
+    background: #fff;
+    padding: 1.75rem 1.5rem;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: 140px;
+}
+
+.education .grid-1 h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #1A1F2E;
+}
+
+.education .grid-1 h3 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #1A1F2E;
+}
+
+.directions {
+    font-family: "Times New Roman", Times, serif;
+    background: #fff;
+    padding: 3.5rem 0 4.5rem;
+}
+
+.directions .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.directions > .container > h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 60px;
+    font-weight: 60;
+    color: #1A1F2E;
+    text-align: left;
+    margin-bottom: 0.75rem;
+
+}
+
+.directions-lead {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #1A1F2E;
+    text-align: left;
+    margin-bottom: 2rem;
+    line-height: 1.35;
+}
+
+.directions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.directions .grid-2 {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #b8d4f0;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.directions-card-image {
+    max-height: 340px;
+    overflow: hidden;
+}
+
+.directions-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.directions-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    padding: 0.75rem 1.5rem 1.25rem;
+    background: #fff;
+    text-align: left;
+}
+
+.directions .grid-2 h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #1A1F2E;
+
+}
+
+.directions .grid-2 h3 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #1A1F2E;
+
+}
+
+.directions-card-btn {
+    display: block;
+    margin-top: 0.25rem;
+    padding: 1rem 1rem;
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1rem;
+    color: #1A1F2E;
+    text-decoration: none;
+}
+
+.directions-card-btn:hover {
+    background: #fff;
+}
+
+.frequent-questions {
+    font-family: "Times New Roman", Times, serif;
+    background: #fff;
+    padding: 3.5rem 0 4.5rem;
+}
+
+.frequent-questions .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.frequent-questions > .container > h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 60px;
+    font-weight: 60;
+    color: #1A1F2E;
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.questions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.faq-item {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.faq-trigger {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    border: none;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1.15rem;
+    color: #1A1F2E;
+}
+
+.faq-icon {
+    font-size: 50px;
+    font-weight: 400;
+    line-height: 1;
+    color: #1A1F2E;
+    text-align: center;
+}
+
+.faq-panel {
+    padding: 0 1.5rem 1.25rem;
+    border-top: 1px solid #eef0f3;
+}
+
+.faq-panel[hidden] {
+    display: none;
+}
+
+.faq-panel h3 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #1A1F2E;
+    padding-top: 1rem;
+}
+
+.faq-item.is-open .faq-trigger {
+    padding-bottom: 0.75rem;
+}
+
+.faq-question {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #1A1F2E;
+}
+
+/* Новости и статьи */
+
+.news {
+    font-family: "Times New Roman", Times, serif;
+    background: #fff;
+    padding: 3.5rem 0 4.5rem;
+}
+
+.news .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.news-top {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    gap: 1.5rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.news-intro h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 60px;
+    font-weight: 60;
+    color: #1A1F2E;
+    text-align: left;
+    margin-bottom: 0.5rem;
+}
+
+.news-subtitle {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #1A1F2E;
+}
+
+.news-all-btn {
+    justify-self: end;
+    align-self: center;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 24px;
+    color: #1A1F2E;
+    text-decoration: none;
+    padding: 0.65rem 1.25rem;
+
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.news .grid-3 {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.news-card-image {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.news-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news-card-body {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    padding: 1rem;
+    text-align: left;
+}
+
+.news .grid-3 h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #1A1F2E;
+    
+}
+
+.news .grid-3 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #1A1F2E;
+    flex: 1 1 auto;
+}
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 0.95rem;
+    color: #1A1F2E80;
+    opacity: 0.5;
+}
+
+.news-date-icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%236b7280' stroke-width='1.3'%3E%3Crect x='2.5' y='3.5' width='13' height='12' rx='1.5'/%3E%3Cpath d='M6 2v3M12 2v3M2.5 8h13'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* контакты */
+
+.contacts-section {
+    font-family: "Times New Roman", Times, serif;
+    background: #fff;
+    padding: 3.5rem 0 4.5rem;
+}
+
+.contacts-section .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.contacts h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 60px;
+    font-weight: 60;
+    color: #1A1F2E;
+    margin-bottom: 1rem;
+}
+
+.contacts > p {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #1A1F2E;
+}
+
+.contacts dl {
+    margin: 1.5rem 0 1.25rem;
+}
+
+.contacts dt {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #6b7280;
+    margin-top: 1.5rem;
+}
+
+.contacts dt:first-of-type {
+    margin-top: 0;
+}
+
+.contacts dd {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-top: 0.25rem;
+}
+
+.contacts dd a {
+    color: #1A1F2E;
+    text-decoration: none;
+}
+
+.contacts dd a:hover {
+    text-decoration: underline;
+}
+
+.contacts > a[href^="tel:"] {
+    display: block;
+    margin-top: 0.5rem;
+    padding: 0rem 3rem;
+    text-align: left;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    color: #1A1F2E;
+    text-decoration: none;
+
+}
+
+.maps {
+    min-height: 420px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.maps iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    border: 0;
+}
+
+.footer-section {
+    background: #1A1F2E;
+    padding: 3rem 0 2rem;
+}
+
+.footer-section .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content max-content;
+    gap: 5rem 10rem;
+    align-items: start;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    margin-right: 3rem;
+}
+
+.footer-logo:hover {
+    color: #e8eaef;
+}
+
+.footer-logo img {
+    display: block;
+    flex-shrink: 0;
+}
+
+.footer-desc {
+    margin-top: 1.25rem;
+    max-width: 626px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #F0F4FF;
+}
+
+.footer-title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #F0F4FF;
+    margin-bottom: 1rem;
+}
+
+.footer-list {
+    list-style: none;
+    opacity: 0.75;
+}
+
+.footer-list li {
+    margin-bottom: 0.65rem;
+}
+
+.footer-nav .footer-list a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #F0F4FF;
+    text-decoration: none;
+}
+
+.footer-nav .footer-list a:hover {
+    color: #F0F4FF;
+}
+
+.footer-contacts .footer-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+}
+
+.footer-icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    color: #F0F4FF;
+}
+
+.footer-contacts .footer-list a,
+.footer-contacts .footer-list span {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #F0F4FF;
+    text-decoration: none;
+}
+
+.footer-contacts .footer-list a:hover {
+    color: #F0F4FF;
+}
+
+.footer-rule {
+    border: 0;
+    border-top: 1px solid #F0F4FF;
+    margin: 2.25rem 0 1.25rem;
+}
+
+.footer-copy {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #F0F4FF;
+}
+
+@media (max-width: 1536px) {
+    .hero-section {
+        padding: 3rem 0 2.5rem;
+    }
+
+    .hero-title {
+        font-size: 80px;
+    }
+
+    .footer-grid {
+        gap: 3rem 6rem;
+    }
+
+    .catalog .container,
+    .detail .container,
+    .kbase .container,
+    .agency .container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero-section .container,
+    .slider-section .container,
+    .education .container,
+    .directions .container,
+    .frequent-questions .container,
+    .news .container,
+    .contacts-section .container,
+    .catalog .container,
+    .detail .container,
+    .kbase .container,
+    .agency .container,
+    .footer-section .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .hero-section {
+        padding: 2.5rem 0 2rem;
+    }
+
+    .hero-title {
+        font-size: 56px;
+    }
+
+    .slider-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 22px;
+    }
+
+    .slider-btn-prev {
+        left: 10px;
+    }
+
+    .slider-btn-next {
+        right: 10px;
+    }
+
+    .education-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .education h1,
+    .directions > .container > h1,
+    .frequent-questions > .container > h1,
+    .news-intro h1,
+    .contacts h2 {
+        font-size: 44px;
+    }
+
+    .news-subtitle {
+        font-size: 26px;
+    }
+
+    .directions-lead {
+        font-size: 28px;
+    }
+
+    .education .grid-1 h2 {
+        font-size: 28px;
+    }
+
+    .education .grid-1 h3 {
+        font-size: 18px;
+    }
+
+    .faq-question {
+        font-size: 26px;
+    }
+
+    .faq-icon {
+        font-size: 36px;
+    }
+
+    .faq-trigger {
+        padding: 1rem 1.25rem;
+    }
+
+    .news-top {
+        grid-template-columns: 1fr;
+        justify-items: start;
+    }
+
+    .news-all-btn {
+        justify-self: start;
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contacts-section .container {
+        grid-template-columns: 1fr;
+    }
+
+    .maps,
+    .maps iframe {
+        min-height: 360px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-nav,
+    .footer-contacts {
+        justify-self: start;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero-section .container,
+    .slider-section .container,
+    .education .container,
+    .directions .container,
+    .frequent-questions .container,
+    .news .container,
+    .contacts-section .container,
+    .catalog .container,
+    .detail .container,
+    .kbase .container,
+    .agency .container,
+    .footer-section .container {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-title img {
+        max-height: 0.75em;
+        margin-left: 0.1em;
+    }
+
+    .slider-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 18px;
+    }
+
+    .slider-btn-prev {
+        left: 6px;
+    }
+
+    .slider-btn-next {
+        right: 6px;
+    }
+
+    .slider-dot {
+        width: 14px;
+        height: 14px;
+    }
+
+    .education,
+    .directions,
+    .frequent-questions,
+    .news,
+    .contacts-section,
+    .footer-section {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .education-grid,
+    .directions-grid,
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .education h1,
+    .directions > .container > h1,
+    .frequent-questions > .container > h1,
+    .news-intro h1,
+    .contacts h2 {
+        font-size: 32px;
+    }
+
+    .news-subtitle {
+        font-size: 20px;
+    }
+
+    .directions-lead {
+        font-size: 20px;
+        margin-bottom: 1.5rem;
+    }
+
+    .education .grid-1 {
+        padding: 1.25rem 1.25rem;
+        min-height: 0;
+    }
+
+    .education .grid-1 h2 {
+        font-size: 22px;
+    }
+
+    .education .grid-1 h3 {
+        font-size: 16px;
+    }
+
+    .directions-card-image {
+        max-height: 240px;
+    }
+
+    .news .grid-3 h2 {
+        font-size: 22px;
+    }
+
+    .news .grid-3 h3 {
+        font-size: 16px;
+    }
+
+    .faq-question {
+        font-size: 18px;
+    }
+
+    .faq-icon {
+        font-size: 28px;
+    }
+
+    .faq-trigger {
+        padding: 0.9rem 1rem;
+        gap: 0.75rem;
+    }
+
+    .faq-panel h3 {
+        font-size: 18px;
+    }
+
+    .contacts > p,
+    .contacts dt {
+        font-size: 20px;
+    }
+
+    .contacts dd {
+        font-size: 16px;
+    }
+
+    .contacts > a[href^="tel:"] {
+        font-size: 20px;
+        padding: 0.75rem 1.25rem;
+    }
+
+    .maps,
+    .maps iframe {
+        min-height: 280px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-title {
+        font-size: 22px;
+    }
+
+    .footer-desc,
+    .footer-nav .footer-list a,
+    .footer-contacts .footer-list a,
+    .footer-contacts .footer-list span {
+        font-size: 16px;
+    }
+
+    .footer-logo {
+        font-size: 18px;
+    }
+
+    .footer-logo img {
+        width: 42px;
+        height: auto;
+    }
+}
+
+@media (max-width: 375px) {
+    .hero-section .container,
+    .slider-section .container,
+    .education .container,
+    .directions .container,
+    .frequent-questions .container,
+    .news .container,
+    .contacts-section .container,
+    .catalog .container,
+    .detail .container,
+    .kbase .container,
+    .agency .container,
+    .footer-section .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .hero-title {
+        font-size: 28px;
+    }
+
+    .education h1,
+    .directions > .container > h1,
+    .frequent-questions > .container > h1,
+    .news-intro h1,
+    .contacts h2 {
+        font-size: 26px;
+    }
+
+    .news-subtitle {
+        font-size: 17px;
+    }
+
+    .news-all-btn {
+        font-size: 16px;
+        padding: 0.5rem 1rem;
+    }
+
+    .directions-lead {
+        font-size: 17px;
+    }
+
+    .faq-question {
+        font-size: 16px;
+    }
+
+    .faq-icon {
+        font-size: 24px;
+    }
+
+    .contacts > a[href^="tel:"] {
+        font-size: 17px;
+        padding: 0.65rem 1rem;
+        text-align: center;
+    }
+
+    .footer-copy {
+        font-size: 0.75rem;
+    }
+}
+
+

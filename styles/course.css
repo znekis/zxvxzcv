@@ -1,0 +1,540 @@
+.detail {
+    background: #f0f2f5;
+    padding: 2rem 0 4rem;
+}
+
+.detail .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.detail .back {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #6b7280;
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+}
+
+.detail .back:hover {
+    color: #1A1F2E;
+}
+
+.detail .head {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.detail .tag {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    color: #3B82F6;
+    margin-bottom: 0.5rem;
+}
+
+.detail .head h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 60px;
+    font-weight: 400;
+    color: #3B82F6;
+    line-height: 1.25;
+    margin-bottom: 0.75rem;
+}
+
+.detail .head h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #6b7280;
+    line-height: 1.5;
+    max-width: 990px;
+    margin: 0 auto 1.25rem;
+}
+
+.detail .stats {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 2rem;
+}
+
+.detail .stats li {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    color: #3B82F6;
+}
+
+.detail .stats svg {
+    width: 32px;
+    height: 32px;
+    color: #3B82F6;
+}
+
+.detail .layout {
+    display: grid;
+    grid-template-columns: 1fr minmax(520px, 580px);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.detail .box {
+    background: #fff;
+    border: 1px solid #dce8f4;
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 1000px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 10px 0 rgba(59, 130, 246, 0.2);
+}
+
+.detail .box h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-bottom: 1.25rem;
+}
+
+.detail .box.program > h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.detail .box.gain > h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.detail .teacher .row {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+.detail .avatar {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.detail .teacher h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-bottom: 1rem;
+}
+
+.detail .role {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #3B82F6;
+    margin-bottom: 0.75rem;
+}
+
+.detail .bio {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 705px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.detail .module {
+    background: #f8fafc;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.detail .module:last-child {
+    margin-bottom: 0;
+}
+
+.detail .module .row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.65rem;
+}
+
+.detail .module h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #1A1F2E;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.detail .num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    font-size: 36px;
+    font-weight: 500;
+    color: #3B82F6;
+    font-family: 'Times New Roman', Times, serif;
+    background: #3B82F633;
+    border-radius: 50%;
+}
+
+.detail .module ul,
+.detail .gain ul {
+    list-style: none;
+    margin-left: calc(28px + 0.75rem);
+}
+
+.detail .module li {
+    position: relative;
+    padding-left: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #1A1F2E;
+    line-height: 1.45;
+    margin-bottom: 0.35rem;
+}
+
+.detail .module li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: #22c55e;
+    font-weight: 700;
+}
+
+.detail .gain li {
+    position: relative;
+    padding-left: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #1A1F2E;
+    line-height: 1.45;
+    margin-bottom: 0.5rem;
+}
+
+.detail .gain li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: #22c55e;
+    font-weight: 700;
+}
+
+.detail .aside {
+    top: 1rem;
+    min-width: 500px;
+}
+
+.detail .aside .box {
+    max-width: none;
+}
+
+.detail .buy {
+    padding: 2rem 1.5rem 0;
+    overflow: hidden;
+}
+
+.detail .buy > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.detail .buy .price,
+.detail .buy .month,
+.detail .buy .enroll,
+.detail .buy .ask,
+.detail .buy .feat {
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+}
+
+.detail .buy .price {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-top: 1rem;
+    margin-bottom: 0.15rem;
+}
+
+.detail .buy .month {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-bottom: 1rem;
+}
+
+.detail .enroll {
+    display: block;
+    text-align: center;
+    padding: 1.5rem 0rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+    background: #3B82F6;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-bottom: 0.65rem;
+}
+
+.detail .ask {
+    display: block;
+    text-align: center;
+    padding: 0.75rem 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #3B82F6;
+    background: #e8edf3;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-bottom: 1.25rem;
+}
+
+.detail .feat {
+    list-style: none;
+}
+
+.detail .feat li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding-left: 0;
+    margin-bottom: 1rem;
+}
+
+.detail .feat li::before {
+    display: none;
+}
+
+.detail .feat img {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+}
+
+.detail .feat .label {
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-bottom: 0.2rem;
+}
+
+.detail .feat p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #1A1F2E80;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.detail .feat li > div {
+    min-width: 0;
+    flex: 1;
+}
+
+.detail .help {
+    background: #dce8f4;
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.detail .help h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #1A1F2E;
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+}
+
+.detail .help p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #6b7280;
+    margin-bottom: 2rem;
+}
+
+.detail .help a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #3B82F6;
+    text-decoration: none;
+}
+
+
+@media (max-width: 1536px) {
+    .detail .layout {
+        grid-template-columns: 1fr minmax(460px, 520px);
+    }
+
+    .detail .aside {
+        min-width: 460px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .detail .container {
+        padding: 0 1.5rem;
+    }
+
+    .detail .head h1 {
+        font-size: 44px;
+    }
+
+    .detail .head h3 {
+        font-size: 20px;
+    }
+
+    .detail .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .detail .aside {
+        position: static;
+        min-width: 0;
+    }
+
+    .detail .feat p {
+        white-space: normal;
+    }
+
+    .detail .box {
+        max-width: none;
+    }
+
+    .detail .teacher .row {
+        gap: 1.5rem;
+    }
+
+    .detail .avatar {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 640px) {
+    .detail {
+        padding: 2rem 0 3rem;
+    }
+
+    .detail .container {
+        padding: 0 1.25rem;
+    }
+
+    .detail .head h1 {
+        font-size: 32px;
+    }
+
+    .detail .head h3 {
+        font-size: 18px;
+    }
+
+    .detail .tag {
+        font-size: 18px;
+    }
+
+    .detail .teacher .row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .detail .stats {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .detail .box h2,
+    .detail .box.program > h2,
+    .detail .box.gain > h2 {
+        font-size: 28px;
+    }
+
+    .detail .module h2 {
+        font-size: 22px;
+    }
+
+    .detail .module ul {
+        margin-left: 0;
+    }
+
+    .detail .buy .price {
+        font-size: 28px;
+    }
+
+    .detail .enroll,
+    .detail .ask {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .detail .container {
+        padding: 0 1rem;
+    }
+
+    .detail .head h1 {
+        font-size: 26px;
+    }
+
+    .detail .head h3 {
+        font-size: 16px;
+    }
+
+    .detail .box {
+        padding: 1.25rem;
+    }
+
+    .detail .module li,
+    .detail .gain li {
+        font-size: 16px;
+    }
+
+    .detail .buy .price {
+        font-size: 24px;
+    }
+
+    .detail .buy .month {
+        font-size: 16px;
+    }
+}

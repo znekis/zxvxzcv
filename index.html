@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Академия знаний</title>
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="logo/vaadin_academy-cap.svg">Академия<br>Знаний</a>
+
+            <nav class="primary-nav">
+                <ul class="nav-list">
+                    <li><a href="catalog.html">Курсы</a></li>
+                    <li><a href="knowledge-base.html">База знаний</a></li>
+                    <li><a href="agency.html">Подбор курса</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-buttons">
+                <a href="#" class="btn-login">Войти</a>
+                <a href="#" class="btn-registr">Начать обучение</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section class="hero-section">
+            <div class="container">
+                <h1 class="hero-title">АКАДЕМИЯ ЗНАНИЙ<img src="logo/vaadin_academy-cap-black.svg" alt=""></h1>
+            </div>
+        </section>
+
+        <section class="slider-section">
+            <div class="container">
+                <div class="slider">
+                    <button class="slider-btn slider-btn-prev" data-slider-prev aria-label="Предыдущий слайд">&#10094;</button>
+                    <div class="slider-track" data-slider-track>
+                        <div class="slider-slide">
+                            <img src="slider-images/variant=ver 1.png" alt="Слайд 1">
+                        </div>
+                        <div class="slider-slide">
+                            <img src="slider-images/variant=ver 2.png" alt="Слайд 2">
+                        </div>
+                        <div class="slider-slide">
+                            <img src="slider-images/variant=ver 3.png" alt="Слайд 3">
+                        </div>
+                        <div class="slider-slide">
+                            <img src="slider-images/variant=ver 4.png" alt="Слайд 4">
+                        </div>
+                    </div>
+                    <button class="slider-btn slider-btn-next" data-slider-next aria-label="Следующий слайд">&#10095;</button>
+                </div>
+                <div class="slider-dots" id="data-slider-dots"></div>
+            </div>
+        </section>
+
+        <section class="education">
+            <div class="container">
+                <h1>Образование, доступное 24/7</h1>
+                <div class="education-grid">
+                    <div class="grid-1">
+                        <h2>Государственная аккредитация</h2>
+                        <h3>Дипломы государственного образца, признаваемые по всей России</h3>
+                    </div>
+                    <div class="grid-1">
+                        <h2>Современная онлайн-платформа</h2>
+                        <h3>Удобная платформа для обучения с любого устройства в любое время</h3>
+                    </div>
+                    <div class="grid-1">
+                        <h2>Практико-<br>ориентированные курсы</h2>
+                        <h3>Программы, разработанные с учетом требований работодателей</h3>
+                    </div>
+                    <div class="grid-1">
+                        <h2>Библиотека<br>материалов</h2>
+                        <h3>Пожизненный доступ к учебным материалам после завершения обучения</h3>
+                    </div>
+                    <div class="grid-1">
+                        <h2>Поддержка<br>кураторов</h2>
+                        <h3>Персональное сопровождение на протяжении всего обучения</h3>
+                    </div>
+                    <div class="grid-1">
+                        <h2>Опытные<br>преподаватели</h2>
+                        <h3>Кандидаты и доктора наук, практикующие специалисты</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="directions">
+            <div class="container">
+                <h1>Направления обучения</h1>
+                <h2 class="directions-lead">Выберите программу, которая соответствует вашим целям и амбициям</h2>
+                <div class="directions-grid">
+                    <div class="grid-2">
+                        <div class="directions-card-image">
+                            <img src="direction/photo1.png" alt="Программы переподготовки">
+                        </div>
+                        <div class="directions-card-body">
+                            <h2>Программы профессиональной переподготовки</h2>
+                            <h3>Получите новую специальность за 3-6 месяцев с выдачей диплома государственного образца</h3>
+                            <a href="#" class="directions-card-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="grid-2">
+                        <div class="directions-card-image">
+                            <img src="direction/photo2.png" alt="Повышение квалификации">
+                        </div>
+                        <div class="directions-card-body">
+                            <h2>Курсы повышения квалификации</h2>
+                            <h3>Актуализируйте знания и получите удостоверение о повышении квалификации</h3>
+                            <a href="#" class="directions-card-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="grid-2">
+                        <div class="directions-card-image">
+                            <img src="direction/photo3.png" alt="Высшее образование">
+                        </div>
+                        <div class="directions-card-body">
+                            <h2>Высшее образование</h2>
+                            <h3>Бакалавриат и магистратура по актуальным направлениям подготовки</h3>
+                            <a href="#" class="directions-card-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="grid-2">
+                        <div class="directions-card-image">
+                            <img src="direction/photo4.png" alt="Дополнительное образование">
+                        </div>
+                        <div class="directions-card-body">
+                            <h2>Дополнительное образование</h2>
+                            <h3>Разнообразные курсы для взрослых и детей по развитию навыков и хобби</h3>
+                            <a href="#" class="directions-card-btn">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="frequent-questions">
+            <div class="container">
+                <h1>Часто задаваемые вопросы</h1>
+                <div class="questions">
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+                            <span class="faq-question">Как начать обучение?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
+                            <h3>Легко.</h3>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                            <span class="faq-question">Как проходит аттестация?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+                            <h3>Не сложно.</h3>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                            <span class="faq-question">Выдается ли диплом государственного образца?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+                            <h3>Да.</h3>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                            <span class="faq-question">Можно ли учиться с мобильного телефона?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+                            <h3>Возможно.</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="container">
+                <div class="news-top">
+                    <div class="news-intro">
+                        <h1>Новости и статьи</h1>
+                        <h2 class="news-subtitle">Следите за последними новостями института</h2>
+                    </div>
+                    <a href="#" class="news-all-btn">Все новости</a>
+                </div>
+                <div class="news-grid">
+                    <article class="grid-3">
+                        <div class="news-card-image">
+                            <img src="news/Frame 42.png" alt="IT-программы">
+                        </div>
+                        <div class="news-card-body">
+                            <h2>Новые программы повышения квалификации в области IT</h2>
+                            <h3>Мы запустили 5 новых программ для IT-специалистов: Python-разработка, Data Science, Кибербезопасность и другие…</h3>
+                            <div class="news-meta">
+                                <span class="news-date-icon" aria-hidden="true"></span>
+                                <time datetime="2026-03-28">28 марта 2026</time>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="grid-3">
+                        <div class="news-card-image">
+                            <img src="news/Frame 42 (1).png" alt="Вебинары">
+                        </div>
+                        <div class="news-card-body">
+                            <h2>Расписание вебинаров на май 2026</h2>
+                            <h3>Приглашаем на бесплатные вебинары для абитуриентов. Узнайте больше о наших программах, задайте вопросы…</h3>
+                            <div class="news-meta">
+                                <span class="news-date-icon" aria-hidden="true"></span>
+                                <time datetime="2026-04-20">20 апреля 2026</time>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="grid-3">
+                        <div class="news-card-image">
+                            <img src="news/Frame 42 (2).png" alt="Онлайн-образование">
+                        </div>
+                        <div class="news-card-body">
+                            <h2>Как онлайн-образование меняет карьерные возможности</h2>
+                            <h3>Статья от нашего ректора о том, как дистанционное обучение открывает новые горизонты для профессионального развития…</h3>
+                            <div class="news-meta">
+                                <span class="news-date-icon" aria-hidden="true"></span>
+                                <time datetime="2026-03-20">20 марта 2026</time>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts-section">
+            <div class="container">
+                <div class="contacts">
+                    <h2>Контакты</h2>
+                    <p>443111, г. Самара, Московское шоссе, 125А</p>
+                    <dl>
+                        <dt>Режим работы</dt>
+                        <dd>Понедельник–пятница с 8:30 до 17:00, перерыв на обед с 13:00 до 13:30</dd>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:AcademyofKnowledge@mail.ru">AcademyofKnowledge@mail.ru</a></dd>
+                        <dt>Телефон</dt>
+                        <dd>+7 (946) 123-45-67</dd>
+                        <dt>Есть вопросы?</dt>
+                        <dd>За консультацией по образовательным услугам обращаться по телефону:</dd>
+                    </dl>
+                    <a href="tel:+79461234567">+7 (946) 123-45-67</a>
+                </div>
+                <div class="maps">
+                    <iframe src="https://yandex.ru/map-widget/v1/?ll=50.2089626%2C53.2392361&amp;z=18&amp;pt=50.2089626%2C53.2392361%2Cpm2rdm" title="Карта: Московское шоссе, 125А, Самара" width="560" height="400"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section class="footer-section">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="index.html" class="footer-logo">
+                            <img src="logo/vaadin_academy-cap-white.svg" width="50" height="50" alt="Академия Знаний">
+                            <span>Академия<br>Знаний</span>
+                        </a>
+                        <p class="footer-desc">Современная образовательная платформа с государственной аккредитацией. Получайте качественное образование 24/7 в удобном формате.</p>
+                    </div>
+                    <nav class="footer-nav" aria-label="Навигация">
+                        <h2 class="footer-title">Навигация</h2>
+                        <ul class="footer-list">
+                            <li><a href="catalog.html">Каталог курсов</a></li>
+                            <li><a href="knowledge-base.html">База знаний</a></li>
+                            <li><a href="agency.html">Подбор программы</a></li>
+                        </ul>
+                    </nav>
+                    <div class="footer-contacts">
+                        <h2 class="footer-title">Контакты</h2>
+                        <ul class="footer-list">
+                            <li>
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                                <a href="tel:+79461234567">+7 (946) 123-45-67</a>
+                            </li>
+                            <li>
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                                <a href="mailto:AcademyofKnowledge@mail.ru">AcademyofKnowledge@mail.ru</a>
+                            </li>
+                            <li>
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+                                <span>г. Самара, Московское шоссе, 125А</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="footer-rule">
+                <p class="footer-copy">© 2026 Академия Знаний. Все права защищены.</p>
+            </div>
+        </section>
+    </footer>
+    <script src="JS/slider.js"></script>
+    <script src="JS/questions.js"></script>
+</body>
+</html>
